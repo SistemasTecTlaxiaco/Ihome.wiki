@@ -1,1 +1,2 @@
-Welcome to the Ihome wiki!
+![](https://github.com/SistemasTecTlaxiaco/Ihome/blob/main/Imagenes_wiki/Bienvenidos_.png)
+
