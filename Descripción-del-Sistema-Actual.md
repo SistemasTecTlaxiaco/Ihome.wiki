@@ -1,0 +1,1 @@
+ihome es un proyecto que pretende hacer más fácil la venta de algún inmueble a través de una tienda online en la que   los usuarios se pueden registrar y acceder, la plataforma permite a los usuarios: anunciar, comprar, pagar y vender de una manera muy práctica.  todos pueden ser vendedores, compradores y anunciantes al mismo tiempo.
