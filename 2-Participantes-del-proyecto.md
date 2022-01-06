@@ -1,16 +1,16 @@
-Nombre 	       ---                 Rol
+Nombre 	       - - -                 Rol
 ***
 
-Cristhopher Mayoral          ---  Líder del Proyecto y analista
+Cristhopher Mayoral          - - -  Líder del Proyecto y analista
 ***
 
-Duilio Aquino                ---    Programador 
+Duilio Aquino                - - -    Programador 
 
 ***
 
-Azucena Tejeda    	---     Diseñador
+Azucena Tejeda    	- - -     Diseñador
 ***
 
-Rigoberto Surydai 	---       Tester
+Rigoberto Surydai 	- - -       Tester
 
 ***
