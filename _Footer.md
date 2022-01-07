@@ -1,0 +1,1 @@
+![Ilustración 12: Casos de uso del sistema.](https://github.com/SistemasTecTlaxiaco/Ihome/blob/main/Imagenes_wiki/Caso%20de%20uso.png?raw=true)
