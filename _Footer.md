@@ -1,1 +1,0 @@
-![Ilustración 12: Casos de uso del sistema.](file:///C:/Users/bike1/Desktop/Caso%20de%20uso.png)
