@@ -1,1 +1,0 @@
-![Ilustración 12: Casos de uso del sistema.](Imagenes_wiki/Caso de uso.png)
