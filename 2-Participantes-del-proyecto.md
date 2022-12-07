@@ -8,7 +8,7 @@ Duilio Aquino                - - -    Programador
 
 ***
 
-Azucena Tejeda    	- - -     Diseñador
+Irvin Salathiel Barrera Valencia    	- - -     Diseñador
 ***
 
 Rigoberto Surydai 	- - -       Tester
